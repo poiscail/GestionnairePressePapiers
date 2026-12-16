@@ -1,4 +1,6 @@
-# Gestionnaire de presse-papiers
+<img src="logo.png" alt="" width="96">
+
+# Écho
 
 Petit outil Windows qui garde l'historique de tout ce que vous copiez (texte et images).
 

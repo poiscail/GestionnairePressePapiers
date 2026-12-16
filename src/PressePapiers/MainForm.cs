@@ -54,7 +54,7 @@ public class MainForm : Form
 
     public MainForm()
     {
-        Text = "Presse-papiers";
+        Text = "Écho";
         Icon = AppIcon;
         Size = new Size(420, 480);
         StartPosition = FormStartPosition.Manual;
